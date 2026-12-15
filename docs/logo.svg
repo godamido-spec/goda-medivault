@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="32" y1="16" x2="480" y2="496" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#071a33"/>
+      <stop offset="0.56" stop-color="#123b6b"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="160" y1="80" x2="368" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8fffc"/>
+    </linearGradient>
+    <linearGradient id="tooth" x1="192" y1="160" x2="336" y2="368" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#020b18" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="116" fill="url(#bg)"/>
+  <circle cx="404" cy="104" r="104" fill="#ffffff" opacity="0.08"/>
+  <circle cx="96" cy="420" r="120" fill="#ffffff" opacity="0.06"/>
+  <g filter="url(#shadow)">
+    <path d="M256 68.8 411.2 128v118.4c0 96-62.4 168.8-155.2 205.6C162.4 415.2 100.8 342.4 100.8 246.4V128L256 68.8Z" fill="url(#shield)" stroke="#7de8de" stroke-width="6"/>
+    <g transform="translate(256 265.6) scale(4.88) translate(-32 -32)">
+      <path d="M32 11C23.4 11 17.8 15.7 17.8 24.2c0 4.6 1.4 7.4 2.8 11.1 1.6 4.2 2.2 9.3 3.1 13.9.5 2.4 1.2 4.6 3.3 4.6 1.9 0 2.6-2.3 3-5 .5-3.5 1.1-7 1.7-7 .6 0 1.2 3.5 1.7 7 .4 2.7 1.1 5 3 5 2.1 0 2.8-2.2 3.3-4.6.9-4.6 1.5-9.7 3.1-13.9 1.4-3.7 2.8-6.5 2.8-11.1C46.2 15.7 40.6 11 32 11Z" fill="url(#tooth)"/>
+    </g>
+    <rect x="232.8" y="176.8" width="46.4" height="152.8" rx="14.4" fill="#ffffff"/>
+    <rect x="179.2" y="229.6" width="153.6" height="46.4" rx="14.4" fill="#ffffff"/>
+  </g>
+  <circle cx="416" cy="400" r="14" fill="#ffffff" opacity="0.9"/>
+  <circle cx="448" cy="368" r="7" fill="#ffffff" opacity="0.72"/>
+</svg>
