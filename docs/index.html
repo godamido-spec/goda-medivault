@@ -79,7 +79,7 @@ footer{padding:22px 0;text-align:center;color:var(--soft);font-size:15px}
       <h1>نزّل البرنامج وجرّبه 14 يوم مجانًا</h1>
       <p>برنامج إدارة عيادات الأسنان. شغّال من غير إنترنت، وبياناتك مشفّرة على جهازك.</p>
       <a class="btn" data-download href="https://wa.me/201515134437"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 11l5 5 5-5M4 21h16"/></svg><span>اطلب لينك التنزيل</span></a>
-      <p class="meta">الإصدار 1.5.4 · حوالي 124 ميجا · ويندوز 10 أو 11 <bdi style="white-space:nowrap">(64-bit)</bdi></p>
+      <p class="meta">الإصدار 1.5.5 · حوالي 124 ميجا · ويندوز 10 أو 11 <bdi style="white-space:nowrap">(64-bit)</bdi></p>
     </div>
     <img class="pic" src="dashboard.png" alt="لوحة العيادة في البرنامج، ببيانات تجريبية" width="3200" height="1880">
   </div>
@@ -90,7 +90,7 @@ footer{padding:22px 0;text-align:center;color:var(--soft);font-size:15px}
   <p class="lede">نزّل الملف على كمبيوتر العيادة نفسه، مش على الموبايل. التفعيل بيبقى مربوط بالجهاز اللي هتشتغل عليه.</p>
   <ol class="steps">
     <li><div><span class="n">1</span><h3>افتح الملف، وعدّي رسالة ويندوز</h3>
-      <p>افتح <bdi>GodaMediVault_Setup_1.5.4_x64.exe</bdi>. ممكن تظهرلك شاشة زرقا، لأن البرنامج جديد ومش متسجّل عند مايكروسوفت كناشر معروف.</p>
+      <p>افتح <bdi>GodaMediVault_Setup_1.5.5_x64.exe</bdi>. ممكن تظهرلك شاشة زرقا، لأن البرنامج جديد ومش متسجّل عند مايكروسوفت كناشر معروف.</p>
       <p><a href="#check">اتأكد من بصمة الملف</a> الأول. لو مطابقة، اضغط <b>More info</b> وبعدها <b>Run anyway</b>.</p></div>
       <div><div class="ss" role="img" aria-label="رسم توضيحي لرسالة ويندوز: اضغط More info ثم Run anyway"><strong>Windows protected your PC</strong><span>Microsoft Defender SmartScreen prevented an unrecognized app from starting.</span><u>More info</u><div><i class="on">Run anyway</i><i>Don't run</i></div></div><p class="hint">رسم توضيحي. زرار Run anyway بيظهر بعد ما تضغط More info.</p></div></li>
     <li><div><span class="n">2</span><h3>كمّل شاشات التسطيب</h3><p>هتاخد دقايق. لو مش متأكد من أي اختيار، سيبه زي ما هو وكمّل.</p></div>
@@ -107,11 +107,11 @@ footer{padding:22px 0;text-align:center;color:var(--soft);font-size:15px}
 <section class="sum" id="check"><div class="w">
   <h2>اتأكد إن الملف أصلي</h2>
   <p class="lede">كل ملف ليه "بصمة" خاصة بيه. لو اتغيّر فيه أي حاجة، البصمة بتختلف. الخطوة دي بتاخد دقيقة.</p>
-  <div class="hash"><small>بصمة SHA-256 لملف التسطيب 1.5.4</small><code>3714AC69A606B0042A5B7F71AD9AE340D391CD89E73714B1ECD32349A5C8FB3D</code></div>
+  <div class="hash"><small>بصمة SHA-256 لملف التسطيب 1.5.5</small><code>DAAE2BCF41EEEBE57DEB29FA4BEBB724E6305AFE8EB609038ACDA6A813320552</code></div>
   <ol>
     <li>افتح فولدر التنزيلات (Downloads).</li>
     <li>اضغط كليك يمين في مكان فاضي واختار <bdi>Open in Terminal</bdi>. في ويندوز 10: دوس Shift مع الكليك يمين، واختار <bdi>Open PowerShell window here</bdi>.</li>
-    <li>الصق الأمر ده واضغط Enter:<div class="cmd"><code id="cmd">Get-FileHash .\GodaMediVault_Setup_1.5.4_x64.exe</code><button id="copy" type="button">نسخ الأمر</button></div></li>
+    <li>الصق الأمر ده واضغط Enter:<div class="cmd"><code id="cmd">Get-FileHash .\GodaMediVault_Setup_1.5.5_x64.exe</code><button id="copy" type="button">نسخ الأمر</button></div></li>
     <li>قارن الرقم اللي تحت كلمة Hash بالبصمة اللي فوق.</li>
   </ol>
   <p class="warn">لو مختلف ولو في حرف واحد: ما تسطّبش الملف، وكلّمنا.</p>
@@ -136,7 +136,7 @@ footer{padding:22px 0;text-align:center;color:var(--soft);font-size:15px}
 <script>
 {
   // Paste the direct installer link here when it is uploaded. While empty, the button opens WhatsApp.
-  const DOWNLOAD_URL = 'https://github.com/godamido-spec/goda-medivault/releases/download/v1.5.4/GodaMediVault_Setup_1.5.4_x64.exe'
+  const DOWNLOAD_URL = 'https://github.com/godamido-spec/goda-medivault/releases/download/v1.5.5/GodaMediVault_Setup_1.5.5_x64.exe'
   const btn = document.querySelector('[data-download]')
   if (DOWNLOAD_URL) { btn.href = DOWNLOAD_URL; btn.querySelector('span').textContent = 'نزّل البرنامج' }
   const copy = document.getElementById('copy')
